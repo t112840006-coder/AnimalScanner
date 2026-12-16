@@ -1,0 +1,4 @@
+<!-- IL2CPP 程式碼裁剪時保留 JSON 反序列化用到的資料類別 -->
+<linker>
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+</linker>

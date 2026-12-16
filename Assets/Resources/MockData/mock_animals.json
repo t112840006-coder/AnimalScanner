@@ -1,0 +1,124 @@
+{
+  "traitQuestions": {
+    "mammal": "牠是哺乳類嗎？",
+    "flies": "牠會飛嗎？",
+    "water": "牠主要生活在水裡或水邊嗎？",
+    "pet": "牠常被當作寵物養嗎？",
+    "big": "牠的體型比人還大嗎？",
+    "taiwan": "牠是台灣的原生動物嗎？",
+    "carnivore": "牠主要吃肉嗎？",
+    "stripes": "牠身上有明顯的斑紋或條紋嗎？"
+  },
+  "animals": [
+    {
+      "info": {
+        "id": "domestic_cat", "commonName": "家貓", "scientificName": "Felis catus", "category": "哺乳類",
+        "summary": "最常見的寵物之一，獨立又愛撒嬌，夜間視力很好。",
+        "diet": "肉食性，需要攝取動物性蛋白質與牛磺酸，常吃貓糧、肉類。",
+        "habitat": "與人類共居，遍布全世界的住家與城市。",
+        "behavior": "喜歡獨處與睡覺，一天可睡 12~16 小時，會用磨爪與蹭臉標記地盤。",
+        "funFact": "貓咪的呼嚕聲頻率約 25~150 Hz，有研究認為能幫助骨骼癒合。", "confidence": 0.93
+      },
+      "traits": { "mammal": true, "flies": false, "water": false, "pet": true, "big": false, "taiwan": false, "carnivore": true, "stripes": true }
+    },
+    {
+      "info": {
+        "id": "domestic_dog", "commonName": "家犬", "scientificName": "Canis lupus familiaris", "category": "哺乳類",
+        "summary": "人類最早馴化的動物之一，忠誠、聰明，品種多樣。",
+        "diet": "雜食偏肉食，可吃狗糧、肉類與部分蔬菜，但巧克力、葡萄有毒。",
+        "habitat": "與人類共居，遍布全世界。",
+        "behavior": "群居性強，靠嗅覺認識世界，喜歡散步與玩耍。",
+        "funFact": "狗的嗅覺細胞約是人類的 40 倍以上。", "confidence": 0.95
+      },
+      "traits": { "mammal": true, "flies": false, "water": false, "pet": true, "big": false, "taiwan": false, "carnivore": false, "stripes": false }
+    },
+    {
+      "info": {
+        "id": "formosan_black_bear", "commonName": "台灣黑熊", "scientificName": "Ursus thibetanus formosanus", "category": "哺乳類",
+        "summary": "台灣最大的陸生哺乳動物，胸前有 V 字形白色斑紋。",
+        "diet": "雜食性，主要吃植物果實、嫩葉、昆蟲，偶爾吃動物屍體。",
+        "habitat": "台灣中高海拔的原始森林。",
+        "behavior": "多單獨活動，擅長爬樹，秋季會大量進食青剛櫟果實。",
+        "funFact": "台灣黑熊不一定會冬眠，因為台灣冬天食物仍然足夠。", "confidence": 0.88
+      },
+      "traits": { "mammal": true, "flies": false, "water": false, "pet": false, "big": true, "taiwan": true, "carnivore": false, "stripes": false }
+    },
+    {
+      "info": {
+        "id": "leopard_cat", "commonName": "石虎", "scientificName": "Prionailurus bengalensis", "category": "哺乳類",
+        "summary": "台灣僅存的原生野生貓科動物，額頭有兩條白色縱紋。",
+        "diet": "肉食性，捕食鼠類、鳥類、蛙類與昆蟲。",
+        "habitat": "台灣中部淺山地區的森林、農地與溪流交界處。",
+        "behavior": "夜行性、獨居，領域性強，善於攀爬與游泳。",
+        "funFact": "石虎耳朵後方有白色斑塊，叫做「虎耳斑」。", "confidence": 0.81
+      },
+      "traits": { "mammal": true, "flies": false, "water": false, "pet": false, "big": false, "taiwan": true, "carnivore": true, "stripes": true }
+    },
+    {
+      "info": {
+        "id": "formosan_blue_magpie", "commonName": "台灣藍鵲", "scientificName": "Urocissa caerulea", "category": "鳥類",
+        "summary": "台灣特有種鳥類，藍色身體配紅嘴紅腳，尾羽很長。",
+        "diet": "雜食性，吃昆蟲、小型爬蟲類、果實，甚至鳥蛋。",
+        "habitat": "台灣低中海拔的闊葉林與次生林。",
+        "behavior": "群居，會集體護巢，常排成一列飛行，俗稱「長尾山娘」。",
+        "funFact": "台灣藍鵲有「合作生殖」行為，前一年的幼鳥會幫忙照顧弟妹。", "confidence": 0.9
+      },
+      "traits": { "mammal": false, "flies": true, "water": false, "pet": false, "big": false, "taiwan": true, "carnivore": false, "stripes": false }
+    },
+    {
+      "info": {
+        "id": "emperor_penguin", "commonName": "皇帝企鵝", "scientificName": "Aptenodytes forsteri", "category": "鳥類",
+        "summary": "體型最大的企鵝，身高可超過 1 公尺，不會飛但擅長潛水。",
+        "diet": "肉食性，主要吃魚、磷蝦與魷魚。",
+        "habitat": "南極洲的海冰與周邊海域。",
+        "behavior": "群體擠在一起取暖，由雄企鵝把蛋放在腳上孵化。",
+        "funFact": "皇帝企鵝可以潛到 500 公尺以上的深海。", "confidence": 0.92
+      },
+      "traits": { "mammal": false, "flies": false, "water": true, "pet": false, "big": false, "taiwan": false, "carnivore": true, "stripes": false }
+    },
+    {
+      "info": {
+        "id": "giraffe", "commonName": "長頸鹿", "scientificName": "Giraffa camelopardalis", "category": "哺乳類",
+        "summary": "世界上最高的陸生動物，身高可達 5~6 公尺。",
+        "diet": "草食性，最愛吃金合歡樹的葉子。",
+        "habitat": "非洲撒哈拉以南的稀樹草原。",
+        "behavior": "群居，站著睡覺，每天只睡很短的時間。",
+        "funFact": "長頸鹿和人一樣只有 7 節頸椎，只是每節都很長。", "confidence": 0.97
+      },
+      "traits": { "mammal": true, "flies": false, "water": false, "pet": false, "big": true, "taiwan": false, "carnivore": false, "stripes": true }
+    },
+    {
+      "info": {
+        "id": "green_sea_turtle", "commonName": "綠蠵龜", "scientificName": "Chelonia mydas", "category": "爬蟲類",
+        "summary": "大型海龜，因體內脂肪呈綠色而得名，台灣澎湖望安是重要產卵地。",
+        "diet": "成龜以海草、藻類為主，幼龜較偏雜食。",
+        "habitat": "熱帶與亞熱帶海域，會回到出生的沙灘產卵。",
+        "behavior": "長距離洄游，可在水中閉氣數小時休息。",
+        "funFact": "海龜蛋的孵化溫度會決定性別，溫度高多半孵出母龜。", "confidence": 0.86
+      },
+      "traits": { "mammal": false, "flies": false, "water": true, "pet": false, "big": false, "taiwan": true, "carnivore": false, "stripes": false }
+    },
+    {
+      "info": {
+        "id": "tiger", "commonName": "老虎", "scientificName": "Panthera tigris", "category": "哺乳類",
+        "summary": "體型最大的貓科動物，身上有黑色條紋，每隻條紋都不同。",
+        "diet": "肉食性，捕食鹿、野豬等大型動物。",
+        "habitat": "亞洲的森林、草原與紅樹林。",
+        "behavior": "獨居、夜行性，喜歡游泳，有很大的領域。",
+        "funFact": "老虎的皮膚上也有條紋，剃毛後仍看得見。", "confidence": 0.94
+      },
+      "traits": { "mammal": true, "flies": false, "water": false, "pet": false, "big": true, "taiwan": false, "carnivore": true, "stripes": true }
+    },
+    {
+      "info": {
+        "id": "clownfish", "commonName": "小丑魚", "scientificName": "Amphiprion ocellaris", "category": "魚類",
+        "summary": "橘色身體配白色條紋的海水魚，與海葵共生。",
+        "diet": "雜食性，吃浮游生物、藻類與小型甲殼類。",
+        "habitat": "印度洋與西太平洋的珊瑚礁海葵中。",
+        "behavior": "身上的黏液保護牠不被海葵螫傷，群體中最大的會是雌魚。",
+        "funFact": "小丑魚都是先雄後雌，雌魚死後最大的雄魚會變性成雌魚。", "confidence": 0.9
+      },
+      "traits": { "mammal": false, "flies": false, "water": true, "pet": true, "big": false, "taiwan": false, "carnivore": false, "stripes": true }
+    }
+  ]
+}
